@@ -1,5 +1,9 @@
 # Good Learning
 
+[![学习备考教练（good-learning）](https://socialistic.ai/api/embed/good-learning-730d6b?lang=zh)](https://socialistic.ai/zh/skill/good-learning-730d6b?utm_source=github&utm_medium=readme&utm_campaign=december-final-exam-prep-students&utm_content=badge)
+
+[网页端在线试跑 good-learning](https://socialistic.ai/zh/skill/good-learning-730d6b?utm_source=github&utm_medium=readme&utm_campaign=december-final-exam-prep-students&utm_content=hyperlink)
+
 一个用于 AI agent 的学习与备考 skill：根据考纲、教材、真题和可用时间建立知识清单、备考计划与每日课程，再依据真实作答整理错题并调整后续安排
 
 ## 能做什么
